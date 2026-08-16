@@ -15,7 +15,7 @@
   "11": {
     "inputs": {
       "samples": [
-        "191",
+        "204",
         0
       ],
       "vae": [
@@ -44,7 +44,7 @@
         0
       ],
       "positive": [
-        "190",
+        "200",
         0
       ],
       "negative": [
@@ -153,8 +153,8 @@
   "173": {
     "inputs": {
       "samples": [
-        "191",
-        1
+        "205",
+        0
       ],
       "vae": [
         "127",
@@ -182,8 +182,8 @@
         0
       ],
       "positive": [
-        "190",
-        1
+        "201",
+        0
       ],
       "negative": [
         "183",
@@ -228,8 +228,8 @@
   "178": {
     "inputs": {
       "samples": [
-        "191",
-        2
+        "206",
+        0
       ],
       "vae": [
         "127",
@@ -257,8 +257,8 @@
         0
       ],
       "positive": [
-        "190",
-        2
+        "202",
+        0
       ],
       "negative": [
         "184",
@@ -400,8 +400,8 @@
         0
       ],
       "positive": [
-        "190",
-        3
+        "203",
+        0
       ],
       "negative": [
         "194",
@@ -432,8 +432,8 @@
   "195": {
     "inputs": {
       "samples": [
-        "191",
-        3
+        "207",
+        0
       ],
       "vae": [
         "127",
@@ -456,6 +456,102 @@
     "class_type": "SaveImage",
     "_meta": {
       "title": "Save Image"
+    }
+  },
+  "200": {
+    "inputs": {
+      "value": [
+        "190",
+        0
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
+    }
+  },
+  "201": {
+    "inputs": {
+      "value": [
+        "190",
+        1
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
+    }
+  },
+  "202": {
+    "inputs": {
+      "value": [
+        "190",
+        2
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
+    }
+  },
+  "203": {
+    "inputs": {
+      "value": [
+        "190",
+        3
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
+    }
+  },
+  "204": {
+    "inputs": {
+      "value": [
+        "191",
+        0
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after UNet)"
+    }
+  },
+  "205": {
+    "inputs": {
+      "value": [
+        "191",
+        1
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after UNet)"
+    }
+  },
+  "206": {
+    "inputs": {
+      "value": [
+        "191",
+        2
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after UNet)"
+    }
+  },
+  "207": {
+    "inputs": {
+      "value": [
+        "191",
+        3
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after UNet)"
     }
   }
 }

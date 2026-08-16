@@ -273,8 +273,9 @@ class SyncBarrierN:
 class PhaseUnload:
     """Passthrough that explicitly frees model memory between workflow phases.
 
-    Drop after a Sync Barrier (or between phases) so the next phase starts
-    with a clean slate instead of relying only on ComfyUI's heuristics.
+    Drop after a Sync Barrier, on every wire into the next phase, so the
+    next phase starts with a clean slate instead of relying on ComfyUI's
+    eviction heuristics (which under-count pressure on MPS).
     Optionally pass a specific model to prefer for eviction; otherwise all
     loaded models are unloaded.
     """
@@ -324,6 +325,11 @@ class PhaseUnload:
                 torch.cuda.ipc_collect()
         except Exception:
             print(" - CUDA cache clear skipped (not available on this device)")
+        try:
+            if hasattr(torch, "mps") and torch.backends.mps.is_available():
+                torch.mps.empty_cache()
+        except Exception:
+            print(" - MPS cache clear skipped (not available on this device)")
 
         return (value,)
 

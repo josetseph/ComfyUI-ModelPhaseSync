@@ -28,7 +28,7 @@
         0
       ],
       "positive": [
-        "190",
+        "210",
         0
       ],
       "negative": [
@@ -115,8 +115,8 @@
         0
       ],
       "positive": [
-        "190",
-        1
+        "211",
+        0
       ],
       "negative": [
         "183",
@@ -161,8 +161,8 @@
         0
       ],
       "positive": [
-        "190",
-        2
+        "212",
+        0
       ],
       "negative": [
         "184",
@@ -280,8 +280,8 @@
         0
       ],
       "positive": [
-        "190",
-        3
+        "213",
+        0
       ],
       "negative": [
         "194",
@@ -359,6 +359,54 @@
     "class_type": "SaveLatent",
     "_meta": {
       "title": "Save Latent"
+    }
+  },
+  "210": {
+    "inputs": {
+      "value": [
+        "190",
+        0
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
+    }
+  },
+  "211": {
+    "inputs": {
+      "value": [
+        "190",
+        1
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
+    }
+  },
+  "212": {
+    "inputs": {
+      "value": [
+        "190",
+        2
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
+    }
+  },
+  "213": {
+    "inputs": {
+      "value": [
+        "190",
+        3
+      ]
+    },
+    "class_type": "PhaseUnload",
+    "_meta": {
+      "title": "Phase Unload (after CLIP)"
     }
   }
 }
